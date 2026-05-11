@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx electron *)",
+      "Bash(awk '{print $2}')",
+      "Bash(xargs kill -9)",
+      "Bash(npm install *)",
+      "Bash(ELECTRON_SKIP_BINARY_DOWNLOAD=1 npm install *)",
+      "Bash(npm_config_electron_mirror=https://npmmirror.com/mirrors/electron/ npm install electron@30.0.0 --save-dev --no-audit --no-fund)",
+      "Bash(npm --version)",
+      "Bash(curl -L --max-time 120 -o /tmp/electron.zip \"https://npmmirror.com/mirrors/electron/v30.0.0/electron-v30.0.0-darwin-arm64.zip\")",
+      "Bash(unzip -q /tmp/electron.zip -d node_modules/electron/dist)",
+      "Bash(./node_modules/.bin/electron . *)",
+      "Bash(npm start *)",
+      "Bash(gh auth *)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git config *)"
+    ]
+  }
+}

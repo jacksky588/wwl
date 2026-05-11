@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pomodoro Timer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="mode-selector">
+      <button class="mode-btn active" data-mode="pomodoro" data-time="25">专注</button>
+      <button class="mode-btn" data-mode="shortBreak" data-time="5">短休息</button>
+      <button class="mode-btn" data-mode="longBreak" data-time="15">长休息</button>
+    </div>
+
+    <div class="timer-container">
+      <div class="progress-ring">
+        <svg class="progress-ring-svg" viewBox="0 0 280 280">
+          <circle class="progress-ring-bg" cx="140" cy="140" r="120" />
+          <circle class="progress-ring-progress" cx="140" cy="140" r="120" />
+        </svg>
+        <div class="timer-display">
+          <span class="time">25:00</span>
+          <span class="mode-label">专注时间</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button class="control-btn secondary" id="resetBtn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <polyline points="1 4 1 10 7 10"></polyline>
+          <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path>
+        </svg>
+      </button>
+      <button class="control-btn primary" id="toggleBtn">
+        <svg class="play-icon" viewBox="0 0 24 24" fill="currentColor">
+          <polygon points="5 3 19 12 5 21 5 3"></polygon>
+        </svg>
+        <svg class="pause-icon hidden" viewBox="0 0 24 24" fill="currentColor">
+          <rect x="6" y="4" width="4" height="16"></rect>
+          <rect x="14" y="4" width="4" height="16"></rect>
+        </svg>
+      </button>
+    </div>
+
+    <div class="task-section">
+      <div class="task-label">当前任务</div>
+      <input type="text" class="task-input" placeholder="输入你正在进行的任务..." />
+    </div>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
